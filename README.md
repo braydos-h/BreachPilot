@@ -1,10 +1,10 @@
 # BreachPilot
 
-> [!IMPORTANT]
-> **Project archive notice:** BreachPilot is being archived because it is outdated and is no longer under active development. Its successor is [Artex](https://github.com/baarai/artex).
+> # [!IMPORTANT]
+> # **Project archive notice:** BreachPilot is being archived because it is outdated and is no longer under active development. Its successor is [Artex](https://github.com/baarai/artex).
 
-<a href="https://opencode.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://opencode.ai/brand/badges/opencode-built-with-g-dark-20.svg"><img alt="Built with OpenCode" src="https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg" height="20" /></picture></a>
-Open-source autonomous security-testing operator for authorized environments. Plans, executes, verifies, and reports full assessment lifecycles with evidence — target-locked, sandboxed, and audited.
+
+## Open-source autonomous security-testing operator for authorized environments. Plans, executes, verifies, and reports full assessment lifecycles with evidence — target-locked, sandboxed, and audited.
 
 [![CI](https://github.com/braydos-h/BreachPilot/actions/workflows/ci.yml/badge.svg)](https://github.com/braydos-h/BreachPilot/actions/workflows/ci.yml)
 ![Go](https://img.shields.io/badge/Go-1.24%2B-00ADD8?style=flat-square&logo=go&logoColor=white)
